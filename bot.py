@@ -14,7 +14,8 @@ from aiogram.exceptions import TelegramBadRequest
 TOKEN = os.getenv("BOT_TOKEN", "").strip()
 ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 CHANNEL = os.getenv("CHANNEL", "@Kevsovodych82").strip()
-
+print("BOT_TOKEN найден:", bool(TOKEN))
+print("ADMIN_ID найден:", bool(ADMIN_ID))
 if not TOKEN:
     raise RuntimeError("Set BOT_TOKEN in environment variables.")
 if not ADMIN_ID:
